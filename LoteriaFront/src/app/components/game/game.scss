@@ -1,0 +1,77 @@
+.game-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.error {
+  color: red;
+  font-weight: bold;
+}
+
+.game-info {
+  margin-bottom: 20px;
+}
+
+.cartilla-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+.carta {
+  border: 1px solid #ccc;
+  padding: 10px;
+  text-align: center;
+  cursor: pointer;
+}
+
+.carta.marked {
+  position: relative;
+  background-color: #e0ffe0;
+}
+
+.carta img {
+  max-width: 100px;
+  height: auto;
+}
+
+.carta.marked::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 80px;
+  height: 80px;
+  transform: translate(-50%, -50%);
+  background: url('/imagenes/Ficha.png') center/contain no-repeat;
+  opacity: 0.9;
+  pointer-events: none;
+}
+
+.other-players {
+  margin-top: 20px;
+}
+
+.player-cartilla {
+  margin-bottom: 20px;
+}
+
+button {
+  padding: 10px 20px;
+  margin: 5px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+button:disabled {
+  background-color: #6c757d;
+  cursor: not-allowed;
+}
